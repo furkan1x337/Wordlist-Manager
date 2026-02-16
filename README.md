@@ -7,7 +7,6 @@
 > This tool is for **authorized penetration testing**, red team operations, and educational use only.  
 > Do **NOT** use Wordlist Manager against systems without **explicit written permission**.
 
----
 
 ## Features
 
@@ -20,7 +19,6 @@
 - Buffered file writing for large-scale output  
 - Capable of generating millions to billions of combinations  
 
----
 
 ## Quick Start
 
@@ -34,7 +32,7 @@ Python 3.8+ recommended.
 
 ---
 
-### Modes
+## Modes
 
 When started, the tool prompts:
 
@@ -46,7 +44,7 @@ Structured combinations without character substitution.
 
 Includes intelligent mutation engine based on real-world password patterns.
 
-## Character Mutation Engine (Special Mode)
+### Character Mutation Engine (Special Mode)
 ```
 a → 4, @, #
 b → 8
@@ -62,13 +60,6 @@ z → 2
 ```
 ---
 
-### Environment:
-```
-8-Core CPU
-16GB RAM
-NVMe SSD
-Python 3.11
-```
 ### Standard Mode (admin)
 ```
 Metric   Result
