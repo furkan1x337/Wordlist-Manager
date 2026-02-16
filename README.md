@@ -84,7 +84,6 @@ RAM   <50MB
 ```
 ### Special Mode (admin)
 ```
-Special Mode (admin)
 Metric   Result
 Variants ~1.2B
 Time  ~38m
