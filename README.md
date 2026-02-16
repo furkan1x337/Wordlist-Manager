@@ -2,6 +2,20 @@
 
 <p align="center"><b>Wordlist Manager is a high-performance password wordlist generation toolkit for offensive security professionals.</b></p>
 
+<div align="center"><pre>
+██     ██  ██████  ██████  ██████  ██      ██ ███████ ████████ 
+██     ██ ██    ██ ██   ██ ██   ██ ██      ██ ██         ██    
+██  █  ██ ██    ██ ██████  ██   ██ ██      ██ ███████    ██    
+██ ███ ██ ██    ██ ██   ██ ██   ██ ██      ██      ██    ██    
+ ███ ███   ██████  ██   ██ ██████  ███████ ██ ███████    ██    
+__  __    _    _   _    _    ____ _____ ____  
+|  \/  |  / \  | \ | |  / \  / ___| ____|  _ \ 
+| |\/| | / _ \ |  \| | / _ \ | |  _|  _| | |_) |
+| |  | |/ ___ \| |\  |/ ___ \| |_| | |___|  _ < 
+|_|  |_/_/   \_\_| \_/_/   \_\____|_____|_| \_\
+:: Offensive Edition :: v1.0 ::
+</pre></div>
+
 ## ⚠️ Legal / Ethical
 
 > This tool is for **authorized penetration testing**, red team operations, and educational use only.  
